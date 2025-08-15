@@ -1,0 +1,46 @@
+**Question 1: How many edges are in the network?**
+
+1.  Count the number of rows in `edges.csv`.
+2.  Store the count as `edge_count`.
+
+**Question 2: Which node has the highest degree?**
+
+1.  For each node in `edges.csv`, count the number of times it appears in either the source or target column.
+2.  Find the node with the maximum count.
+3.  Store the node with the maximum degree as `highest_degree_node`.
+
+**Question 3: What is the average degree of the network?**
+
+1.  Calculate the degree of each node (as in Question 2).
+2.  Calculate the average of all node degrees.
+3.  Store the average degree as `average_degree`.
+
+**Question 4: What is the network density?**
+
+1.  Determine the number of nodes in the network by finding the unique values across source and target columns in `edges.csv`.
+2.  Calculate the number of possible edges in an undirected graph:  n * (n - 1) / 2, where n is the number of nodes.
+3.  Divide the actual number of edges (`edge_count`) by the number of possible edges.
+4.  Store the result as `density`.
+
+**Question 5: What is the length of the shortest path between Alice and Eve?**
+
+1.  Using the `edges.csv` data, implement a shortest path algorithm (e.g., Breadth-First Search) to find the shortest path between the node "Alice" and the node "Eve".
+2.  Determine the number of edges in the shortest path.
+3.  Store the length of the shortest path as `shortest_path_alice_eve`.
+
+**Question 6: Draw the network with nodes labelled and edges shown. Encode as base64 PNG.**
+
+1.  Create a network graph representation from the data in `edges.csv`, with nodes labelled using their names.
+2.  Render the graph as a PNG image.
+3.  Encode the PNG image as a base64 string.
+4.  Ensure the base64 string is under 100kB.
+5.  Store the base64 string as `network_graph`.
+
+**Question 7: Plot the degree distribution as a bar chart with green bars. Encode as base64 PNG.**
+
+1.  Calculate the degree of each node (as in Question 2).
+2.  Create a histogram of the node degrees.
+3.  Render the histogram as a bar chart with green bars.
+4.  Encode the PNG image as a base64 string.
+5.  Ensure the base64 string is under 100kB.
+6.  Store the base64 string as `degree_histogram`.

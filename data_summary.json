@@ -1,0 +1,109 @@
+{
+  "provided_csv": {
+    "filename": "ProvidedCSV.csv",
+    "shape": [
+      7,
+      2
+    ],
+    "columns": [
+      "source",
+      "target"
+    ],
+    "sample_data": [
+      {
+        "source": "Alice",
+        "target": "Bob"
+      },
+      {
+        "source": "Alice",
+        "target": "Carol"
+      },
+      {
+        "source": "Bob",
+        "target": "Carol"
+      }
+    ],
+    "description": "User-provided CSV file: edges.csv (cleaned and formatted)",
+    "formatting_applied": {
+      "formatted_columns": [],
+      "errors": []
+    }
+  },
+  "provided_html": null,
+  "provided_json": null,
+  "provided_sql": null,
+  "scraped_data": [],
+  "database_files": [
+    {
+      "filename": "database_1",
+      "source_url": "ProvidedCSV.csv",
+      "format": "csv",
+      "schema": {
+        "columns": [
+          "source",
+          "target"
+        ],
+        "column_types": {
+          "source": "VARCHAR",
+          "target": "VARCHAR"
+        }
+      },
+      "description": "User-provided CSV file: edges.csv (cleaned and formatted)",
+      "access_query": "SELECT * FROM read_csv_auto('ProvidedCSV.csv', SAMPLE_SIZE=2048)",
+      "from_clause": "read_csv_auto('ProvidedCSV.csv', SAMPLE_SIZE=2048)",
+      "preview_limit_sql": "SELECT * FROM read_csv_auto('ProvidedCSV.csv', SAMPLE_SIZE=2048) LIMIT 10",
+      "sample_data": [
+        {
+          "source": "Alice",
+          "target": "Bob"
+        },
+        {
+          "source": "Alice",
+          "target": "Carol"
+        },
+        {
+          "source": "Bob",
+          "target": "Carol"
+        }
+      ],
+      "total_columns": 2
+    }
+  ],
+  "pdf_extracted_tables": [],
+  "extracted_from_archives": {
+    "csv_files": [],
+    "html_files": [],
+    "json_files": [],
+    "sql_files": []
+  },
+  "extracted_from_text_images": [
+    {
+      "filename": "extracted_data_questions_txt.csv",
+      "source": "extracted_from_questions.txt",
+      "shape": [
+        1,
+        3
+      ],
+      "columns": [
+        "-",
+        "`edge_count`:",
+        "number"
+      ],
+      "data_types": {
+        "-": "object",
+        "`edge_count`:": "object",
+        "number": "object"
+      },
+      "sample_data": [
+        {
+          "-": "-",
+          "`edge_count`:": "`highest_degree_node`:",
+          "number": "string"
+        }
+      ],
+      "extraction_method": "gemini_pro_or_ocr",
+      "processing_timestamp": 1755264753.1653707
+    }
+  ],
+  "total_sources": 2
+}

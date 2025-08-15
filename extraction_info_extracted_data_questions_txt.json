@@ -1,0 +1,27 @@
+{
+  "filename": "extracted_data_questions_txt.csv",
+  "source": "extracted_from_questions.txt",
+  "shape": [
+    1,
+    3
+  ],
+  "columns": [
+    "-",
+    "`edge_count`:",
+    "number"
+  ],
+  "data_types": {
+    "-": "object",
+    "`edge_count`:": "object",
+    "number": "object"
+  },
+  "sample_data": [
+    {
+      "-": "-",
+      "`edge_count`:": "`highest_degree_node`:",
+      "number": "string"
+    }
+  ],
+  "extraction_method": "gemini_pro_or_ocr",
+  "processing_timestamp": 1755264753.1653707
+}
